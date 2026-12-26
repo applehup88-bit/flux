@@ -1,0 +1,6 @@
+{
+  "name": "FluxWeb",
+  "description": "Ouvrez et parcourez vos sites web directement dans une application fluide, rapide et épurée.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

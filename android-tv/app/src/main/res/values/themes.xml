@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.FluxWebTV" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">#0B0D11</item>
+        <item name="android:colorPrimary">#E11D48</item>
+        <item name="android:colorAccent">#F43F5E</item>
+        <item name="android:statusBarColor">#0B0D11</item>
+        <item name="android:navigationBarColor">#0B0D11</item>
+    </style>
+</resources>
